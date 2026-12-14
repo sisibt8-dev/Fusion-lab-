@@ -1,0 +1,29 @@
+FusionLab AR — mettre en ligne et tester
+=========================================
+
+Contenu
+- index.html : l'application en réalité augmentée (tout est dans ce fichier, rien à installer).
+- FusionLab_QR_exercices.pdf : la feuille A4 des 4 exercices avec leurs QR codes, à imprimer.
+
+1. Mettre en ligne (gratuit, environ 5 minutes) avec GitHub Pages
+   a. Crée un compte sur github.com, puis « New repository » : nom fusionlab-ar, Public, « Create repository ».
+   b. Clique « uploading an existing file » et dépose index.html (et le PDF si tu veux). Valide avec « Commit changes ».
+   c. Va dans Settings > Pages. Dans « Branch », choisis main et / (root), puis Save.
+   d. Après une minute, ton lien apparaît : https://TON-PSEUDO.github.io/fusionlab-ar/
+   La caméra ne fonctionne qu'en HTTPS : GitHub Pages l'est par défaut.
+   (Autres solutions qui marchent aussi : Netlify Drop, en glissant le dossier sur app.netlify.com/drop.)
+
+2. Utiliser
+   - Imprime la feuille de QR codes et pose-la sur une table bien éclairée.
+   - Ouvre le lien sur le téléphone, touche « Lancer la caméra et scanner », autorise la caméra.
+   - Vise un QR code : la table de modélisation apparaît par-dessus l'image de la caméra.
+   - Touche les cartes en bas pour poser les objets, glisse-les avec le doigt, puis « Euréka ! ».
+
+3. Mode « AR ancré sur la table » (Android avec Chrome uniquement)
+   - Le bouton n'apparaît que si le téléphone le permet (ARCore / « Services Google Play pour la RA »).
+   - Choisis un exercice, vise la table : un anneau vert apparaît. Touche l'écran pour poser la scène.
+   - Les objets restent posés sur la vraie table quand tu tournes autour.
+
+Limites
+- iPhone : la caméra et le scan fonctionnent, mais pas le mode ancré (Safari ne gère pas encore la RA web).
+- Sans autorisation de caméra, la scène s'affiche sur fond noir.
